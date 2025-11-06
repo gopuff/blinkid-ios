@@ -2890,139 +2890,139 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مسح وجه\nمستند"
+            "value" : "مسح مستند"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naskenujte přední\nstranu dokumentu."
+            "value" : "Naskenujte dokument."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scannen Sie die Vorderseite \n eines Dokuments"
+            "value" : "Scannen Sie das Dokument"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan the front side of the document"
+            "value" : "Scan the document"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escaneo de la parte frontal\nde un documento"
+            "value" : "Escanee el documento"
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I-scan ang unahang bahagi ng dokumento"
+            "value" : "I-scan ang dokumento"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Numérisez le recto\nd'un document"
+            "value" : "Numérisez le document"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "לסרוק את הצד הקדמי של מסמך"
+            "value" : "לסרוק את המסמך"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skenirajte prednju stranu dokumenta"
+            "value" : "Skenirajte dokument"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Szkennelje be egy dokumentum\nelülső oldalát"
+            "value" : "Szkennelje be a dokumentumot"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pindai sisi depan\ndokumen."
+            "value" : "Pindai dokumen."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scansiona il fronte \ndi un documento"
+            "value" : "Scansiona il documento"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Imbas bahagian hadapan\ndokumen"
+            "value" : "Imbas dokumen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan de voorzijde\nvan een document"
+            "value" : "Scan het document"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Digitalize a frente\nde um documento"
+            "value" : "Digitalize o documento"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scanați partea din față\na unui document"
+            "value" : "Scanați documentul"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naskenujte prednú stranu \n preukazu"
+            "value" : "Naskenujte preukaz"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Optično preberite sprednjo\nstran dokumenta"
+            "value" : "Optično preberite dokument"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skenirajte prednju stranu\ndokumenta"
+            "value" : "Skenirajte dokument"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สแกนด้านหน้าของเอกสาร"
+            "value" : "สแกนเอกสาร"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quét mặt trước\ncủa tài liệu"
+            "value" : "Quét tài liệu"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "扫描文件的\n正面"
+            "value" : "扫描 文件"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "掃描文件的正面。"
+            "value" : "掃描文件。"
           }
         }
       }
