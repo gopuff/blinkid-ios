@@ -6848,337 +6848,337 @@
         "ak" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skane krataa no anim"
+            "value" : "Skane krataa no"
           }
         },
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "የሰነዱ የፊት ገፅን ይቃኙ"
+            "value" : "ሰነዱን ይቃኙ"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مسح وجه\nمستند"
+            "value" : "مسح مستند"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ডকুমেন্টের সামনের দিক স্ক্যান করুন"
+            "value" : "ডকুমেন্ট স্ক্যান করুন"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naskenujte přední\nstranu dokumentu."
+            "value" : "Naskenujte dokument."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan dokumentets forside"
+            "value" : "Scan dokumentet"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scannen Sie die Vorderseite \n eines Dokuments"
+            "value" : "Scannen Sie das Dokument"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σαρώστε την μπροστινή όψη του εγγράφου"
+            "value" : "Σαρώστε το έγγραφο"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan the front side of the document"
+            "value" : "Scan the document"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan the front side of the document"
+            "value" : "Scan the document"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escaneo de la parte frontal\nde un documento"
+            "value" : "Escanee el documento"
           }
         },
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escanear la parte delantera del documento"
+            "value" : "Escanear el documento"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "از قسمت جلوی سند اسکن بگیرید"
+            "value" : "از سند اسکن بگیرید"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skannaa asiakirjan etupuoli"
+            "value" : "Skannaa asiakirja"
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I-scan ang unahang bahagi ng dokumento"
+            "value" : "I-scan ang dokumento"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Numérisez le recto\nd'un document"
+            "value" : "Numérisez le document"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Numérisez le recto du document"
+            "value" : "Numérisez le document"
           }
         },
         "ha" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A ɗauki hoton gaban takardar"
+            "value" : "A ɗauki hoton takardar"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "לסרוק את הצד הקדמי של מסמך"
+            "value" : "לסרוק את המסמך"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "दस्तावेज़ के सामने वाले भाग को स्कैन करें"
+            "value" : "दस्तावेज़ स्कैन करें"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skenirajte prednju\nstranu dokumenta"
+            "value" : "Skenirajte dokument"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Szkennelje be egy dokumentum\nelülső oldalát"
+            "value" : "Szkennelje be a dokumentumot"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pindai sisi depan\ndokumen."
+            "value" : "Pindai dokumen."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skannið framhliðina á skjalinu"
+            "value" : "Skannið skjalið"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scansiona il fronte \ndi un documento"
+            "value" : "Scansiona il documento"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "書類の表側をスキャンしてください"
+            "value" : "書類をスキャンしてください"
           }
         },
         "ka-GE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "დაასკანერეთ დოკუმენტის წინა მხარე"
+            "value" : "დაასკანერეთ დოკუმენტი"
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Құжаттың алдыңғы жағын сканерлеңіз"
+            "value" : "Құжатты сканерлеңіз"
           }
         },
         "km-KH" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ស្កេនផ្នែកខាងមុខនៃឯកសារ"
+            "value" : "ស្កេនឯកសារ"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "문서의 앞면을 스캔하세요"
+            "value" : "문서를 스캔하세요"
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skenēt dokumenta priekšpusi"
+            "value" : "Skenēt dokumentu"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Imbas bahagian hadapan\ndokumen"
+            "value" : "Imbas dokumen"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skann forsiden av dokumentet"
+            "value" : "Skann dokumentet"
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "कागजातको अगाडिपट्टिको भाग स्क्यान गर्नुहोस्"
+            "value" : "कागजात स्क्यान गर्नुहोस्"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan de voorzijde\nvan een document"
+            "value" : "Scan het document"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeskanuj przednią stronę dokumentu"
+            "value" : "Zeskanuj dokument"
           }
         },
         "ps-AF" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "د سند مخکینۍ برخه سکین کړئ"
+            "value" : "سند سکین کړئ"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Digitalize a frente\nde um documento"
+            "value" : "Digitalize o documento"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Digitalize a frente do documento"
+            "value" : "Digitalize o documento"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scanați partea din față\na unui document"
+            "value" : "Scanați documentul"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отсканируйте лицевую сторону документа"
+            "value" : "Отсканируйте документ"
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ලේඛනයේ ඉදිරි පැත්ත ස්කෑන් කරන්න"
+            "value" : "ලේඛනය ස්කෑන් කරන්න"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naskenujte prednú stranu \n preukazu"
+            "value" : "Naskenujte preukaz"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Optično preberite sprednjo\nstran dokumenta"
+            "value" : "Optično preberite dokument"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skenirajte prednju stranu\ndokumenta"
+            "value" : "Skenirajte dokument"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skanna dokumentets framsida"
+            "value" : "Skanna dokumentet"
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skani upande wa mbele wa hati"
+            "value" : "Skani hati"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สแกนด้านหน้าของเอกสาร"
+            "value" : "สแกนเอกสาร"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belgenin ön tarafını tara"
+            "value" : "Belgeyi tara"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Відскануйте лицьову сторону документа"
+            "value" : "Відскануйте документ"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دستاویز کے سامنے والے حصے کو اسکین کریں"
+            "value" : "دستاویز کو اسکین کریں"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hujjatning old tomonini skanerlang"
+            "value" : "Hujjatni skanerlang"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quét mặt trước\ncủa tài liệu"
+            "value" : "Quét tài liệu"
           }
         },
         "yo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ṣe ẹ̀dà àwòrán iwájú ìwé àkọsílẹ̀"
+            "value" : "Ṣe ẹ̀dà àwòrán ìwé àkọsílẹ̀"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "扫描文件的\n正面"
+            "value" : "扫描 文件"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "掃描文件的正面。"
+            "value" : "掃描文件。"
           }
         }
       }
